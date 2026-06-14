@@ -42,3 +42,11 @@ venv/
 
 # Python egg
 *.egg-info/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Claude Code local settings
+.claude/
